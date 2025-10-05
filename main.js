@@ -1,0 +1,9 @@
+import init, { greet } from "./pkg/rusty_logic_wasm.js";
+
+init().then(() => {
+	greet("WebAssembly");
+});
+
+function wasm_get_circuit_save_file(file_name) {
+	return `{"logic_pins":{"0":{"internal_source":{"Net":0},"internal_state":{"Driven":false},"external_source":"Global","external_state":"Floating"},"1":{"internal_source":{"Net":1},"internal_state":{"Driven":true},"external_source":"Global","external_state":"Floating"},"2":{"internal_source":{"Net":3},"internal_state":"Floating","external_source":"Global","external_state":"Floating"},"3":{"internal_source":{"Net":2},"internal_state":"Floating","external_source":"Global","external_state":"Floating"}},"graphic_pins":{"0":[[5,3],"E","Q",false,[0]],"3":[[-4,4],"W","B",false,[3]],"1":[[5,-4],"E","Q#",false,[1]],"2":[[-4,-5],"W","A",false,[2]]},"components":{"0":{"GateNor":{"pin_states":{"1":"Floating","2":{"Driven":true},"0":"Floating"},"pos":[0,-4],"dir":"E","bit_width":null,"name":""}},"1":{"GateNor":{"pin_states":{"0":"Floating","2":{"Driven":false},"1":"Floating"},"pos":[0,3],"dir":"E","bit_width":null,"name":""}}},"wires":{"1":[[4,-1],"W",7],"2":[[-3,-1],"S",2],"6":[[-3,0],"N",2],"7":[[5,3],"W",1],"9":[[-4,-5],"E",1],"3":[[4,-4],"E",1],"8":[[-4,4],"E",1],"0":[[4,3],"S",4],"5":[[5,0],"W",8],"4":[[5,-4],"N",4]},"splitters":{},"labels":{},"block_pin_positions":{"1":[[3,1],"E",true],"0":[[3,-1],"E",true],"3":[[-3,1],"W",true],"2":[[-3,-1],"W",true]},"type_name":"NOR FF","fixed_sub_cycles_opt":2,"clock_enabled":false,"clock_freq":1.0,"clock_state":false}`
+}
